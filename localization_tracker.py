@@ -668,12 +668,13 @@ def plot_traces(
     ax.set_title("Traces")
     ax.set_aspect("equal")
     ax.set_xlim(0, 256*0.16)
-    ax.set_ylim(0, -256*0.16)
+    ax.set_ylim(-256*0.16, -512*0.16)
 
     if save_path is not None:
         save_path = Path(save_path)
         fig.savefig(save_path, dpi=300, bbox_inches="tight")
     else:
+        fig.savefig('44.svg')
         plt.show()
 
 
